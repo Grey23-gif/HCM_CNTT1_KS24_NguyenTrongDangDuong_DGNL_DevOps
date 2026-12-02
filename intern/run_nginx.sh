@@ -1,7 +1,7 @@
 #!/bin/sh
 # Mục 4.1.2 – chạy trang tĩnh bằng image nginx có sẵn. Viết lệnh bên dưới.
 # Script phải chạy được nhiều lần liên tiếp mà không lỗi.
-#!/bin/sh
+
    set -e
 
    docker rm -f nginx-tinh 2>/dev/null || true
